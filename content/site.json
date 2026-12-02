@@ -1,0 +1,56 @@
+{
+  "nome": "Victor Bueno",
+  "frase": "Vida real com risadas e perrengues diários.",
+  "descricao": "Criador de conteúdo de humor e lifestyle, de São Paulo.",
+  "foto": "img/perfil.jpg",
+  "redes": [
+    { "rede": "TikTok", "usuario": "@victrbueno", "link": "https://www.tiktok.com/@victrbueno" },
+    { "rede": "Instagram", "usuario": "@vixtorbueno", "link": "https://www.instagram.com/vixtorbueno/" },
+    { "rede": "YouTube", "usuario": "@VictorBuenovlog", "link": "https://www.youtube.com/@VictorBuenovlog" },
+    { "rede": "Facebook", "usuario": "victrbuenoo", "link": "https://www.facebook.com/victrbuenoo" },
+    { "rede": "Link", "usuario": "linktr.ee/victrbuenoo", "link": "https://linktr.ee/victrbuenoo" }
+  ],
+  "numeros_titulo": "Quase *350 mil pessoas* acompanham o dia a dia do Victor.",
+  "numeros": [
+    { "valor": "268 mil", "legenda": "seguidores no TikTok" },
+    { "valor": "11,3 mi", "legenda": "curtidas no TikTok" },
+    { "valor": "81,8 mil", "legenda": "seguidores no Instagram" },
+    { "valor": "162,8 mil", "legenda": "interações por mês" },
+    { "valor": "+10 mil", "legenda": "visualizações por story" }
+  ],
+  "numeros_data": "novembro de 2026",
+  "sobre": "Victor Bueno é um criador de conteúdo de São Paulo que transforma a rotina em entretenimento. Os perrengues do dia a dia, as viagens e as situações mais comuns viram vídeos leves, engraçados e cheios de personalidade.\n\nO público acompanha porque se reconhece: é conteúdo espontâneo, real e feito para criar conexão, não só visualização.",
+  "publico": "Jovens adultos de 18 a 35 anos, interessados em humor, tendências, estilo de vida e entretenimento.",
+  "conteudos": [
+    { "titulo": "Vídeos curtos e Reels", "descricao": "Humor do cotidiano e reflexões espontâneas, no TikTok e no Instagram." },
+    { "titulo": "Carrosséis", "descricao": "Situações reais contadas com leveza." },
+    { "titulo": "Lifestyle", "descricao": "Rotina, viagens, bem-estar e bastidores." },
+    { "titulo": "Vlogs no YouTube", "descricao": "Histórias mais longas no canal @VictorBuenovlog." }
+  ],
+  "instagram": {
+    "titulo": "No Instagram agora",
+    "behold_feed_id": ""
+  },
+  "marcas": [
+    { "nome": "Magalu", "logo": "" },
+    { "nome": "Snickers", "logo": "" },
+    { "nome": "Kopenhagen", "logo": "" },
+    { "nome": "PlayArte Pictures", "logo": "" },
+    { "nome": "Torra", "logo": "" },
+    { "nome": "Proa", "logo": "" },
+    { "nome": "Nitro Circus", "logo": "" },
+    { "nome": "Hopi Hari", "logo": "" }
+  ],
+  "imprensa": [
+    { "titulo": "Influencer “julga” tutores pela raça dos pets", "veiculo": "BNews", "link": "https://www.bnews.com.br/amp/noticias/bnews-pet/influencer-volta-julgar-tutores-de-caes-pela-raca-dos-pets-mulher-que-tem-pit-bull-e-piriguete-assista.html" },
+    { "titulo": "TikToker “julga” tutores pela raça do cachorro", "veiculo": "Amo Meu Pet", "link": "https://www.amomeupet.org/noticias/9010/tiktoker-e-39julgae-39-tutores-com-base-na-raca-do-cachorro-que-possuem-videos.amp" }
+  ],
+  "contato": {
+    "chamada": "Vamos criar algo juntos?",
+    "texto": "Para campanhas, publis e parcerias, fale direto com o Victor.",
+    "email": "victorbuenocontato@gmail.com",
+    "telefone": "(11) 96703-1938",
+    "whatsapp": "5511967031938",
+    "cidade": "São Paulo, SP"
+  }
+}
