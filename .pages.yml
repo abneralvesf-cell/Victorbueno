@@ -1,0 +1,134 @@
+media:
+  input: img
+  output: img
+
+content:
+  - name: midia-kit
+    label: Mídia kit
+    type: file
+    path: content/site.json
+    fields:
+      - name: nome
+        label: Nome
+        type: string
+        required: true
+      - name: frase
+        label: Frase de destaque
+        type: string
+      - name: descricao
+        label: Descrição curta
+        type: string
+      - name: foto
+        label: Foto de perfil
+        description: Foto quadrada, de preferência com pelo menos 600 x 600 pixels.
+        type: image
+
+      - name: redes
+        label: Redes sociais
+        description: A rede define o ícone (TikTok, Instagram, YouTube, Facebook, Kwai, X, LinkedIn). Qualquer outra aparece com ícone de link.
+        list: true
+        fields:
+          - name: rede
+            label: Rede
+            type: string
+          - name: usuario
+            label: Nome que aparece (ex. @victrbueno)
+            type: string
+          - name: link
+            label: Link do perfil
+            type: string
+
+      - name: numeros_titulo
+        label: Frase dos números
+        description: Coloque entre asteriscos o trecho que fica em amarelo. Ex. Quase *350 mil pessoas* acompanham o dia a dia do Victor.
+        type: string
+      - name: numeros
+        label: Números
+        list: true
+        fields:
+          - name: valor
+            label: Número (ex. 268 mil)
+            type: string
+          - name: legenda
+            label: Legenda (ex. seguidores no TikTok)
+            type: string
+      - name: numeros_data
+        label: Mês da atualização dos números (ex. dezembro de 2026)
+        type: string
+
+      - name: sobre
+        label: Sobre o Victor
+        description: Deixe uma linha em branco entre os parágrafos.
+        type: text
+      - name: publico
+        label: Quem assiste
+        type: text
+      - name: conteudos
+        label: O que ele faz
+        list: true
+        fields:
+          - name: titulo
+            label: Título
+            type: string
+          - name: descricao
+            label: Descrição
+            type: string
+
+      - name: instagram
+        label: Últimos posts do Instagram
+        fields:
+          - name: titulo
+            label: Título da seção
+            type: string
+          - name: behold_feed_id
+            label: ID do feed do Behold
+            description: Copie o "feed ID" do painel do behold.so. Deixe em branco para esconder a seção.
+            type: string
+
+      - name: marcas
+        label: Marcas parceiras
+        list: true
+        fields:
+          - name: nome
+            label: Nome da marca
+            type: string
+          - name: logo
+            label: Logo (opcional)
+            description: Se enviar um logo, ele aparece no lugar do nome.
+            type: image
+
+      - name: imprensa
+        label: Na imprensa
+        list: true
+        fields:
+          - name: titulo
+            label: Título da matéria
+            type: string
+          - name: veiculo
+            label: Site ou jornal
+            type: string
+          - name: link
+            label: Link
+            type: string
+
+      - name: contato
+        label: Contato
+        fields:
+          - name: chamada
+            label: Título do bloco
+            type: string
+          - name: texto
+            label: Texto
+            type: string
+          - name: email
+            label: E-mail
+            type: string
+          - name: telefone
+            label: Telefone (como aparece no site)
+            type: string
+          - name: whatsapp
+            label: WhatsApp só com números, com 55 e DDD (ex. 5511967031938)
+            type: string
+          - name: cidade
+            label: Cidade
+            type: string
